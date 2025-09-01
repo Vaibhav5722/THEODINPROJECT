@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: #333;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-size: 20px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f4b400;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: rgb(6, 6, 6);
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 600px;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 50px;
+        }
+
+        #about {
+            background: #f4f4f4;
+        }
+
+        #about h2 {
+            margin-bottom: 20px;
+            font-size: 30px;
+        }
+
+        #projects {
+            background: #fff;
+        }
+
+        #projects h2 {
+            margin-bottom: 20px;
+            font-size: 30px;
+            text-align: center;
+        }
+
+        /* Project Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery div {
+            background: #ddd;
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* Contact Form */
+        #contact {
+            background: #f4f4f4;
+        }
+
+        #contact h2 {
+            margin-bottom: 20px;
+            font-size: 30px;
+        }
+
+        form {
+            max-width: 600px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        input,
+        textarea {
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 12px;
+            border: none;
+            background: #333;
+            color: white;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #f4b400;
+            color: black;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body style="background-color: cadetblue;">
+
+    <!-- Navbar -->
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header><br>
+    <br>
+
+
+    <!-- Hero Section -->
+    <section style="display: flex;" id="home" class="hero">
+        <div>
+            <img src="./kanna.jpeg" alt="">
+        </div>
+        <div>
+            <h1>Hi, I'm Vaibhav</h1>
+            <p>Aspiring Full-Stack Developer | Passionate about Web & Technology</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section style="background-color: cadetblue;" id="about">
+        <h2>About Me</h2>
+        <p>
+            I'm a web developer passionate about creating beautiful, responsive, and user-friendly websites.
+            I enjoy solving problems and building projects that make an impact.
+        </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section  style="background-color: cadetblue;" id="projects">
+        <h2>My Projects</h2>
+        <div class="gallery">
+            <div>Project 1</div>
+            <div>Project 2</div>
+            <div>Project 3</div>
+            <div>Project 4</div>
+            <div>Project 5</div>
+            <div>Project 6</div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section  style="background-color: cadetblue;" id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input  type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+</body>
+
+</html>

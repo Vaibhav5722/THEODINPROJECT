@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .kok{
+            width: 300px;
+            height: 300px;
+            background-color: blueviolet;
+            animation: pop 5s infinite;
+        }
+        @keyframes pop{
+            0%{background-color: black;
+               transform: rotate(45deg);
+            }
+            50%{background-color: brown;
+            transform: rotate(-45deg);}
+            100%{background-color:burlywood;
+            transform: rotate(90deg);}
+            
+        
+        }
+        @media only screen and (min-width : 426px) and (max-width : 768px) {
+            .kok{
+                width: 150px;
+                height: 150px;
+                background-color: chartreuse;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="kok">
+
+    </div>
+    
+</body>
+</html>
